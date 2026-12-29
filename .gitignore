@@ -1,0 +1,7 @@
+.env
+*.env
+agent.json
+logs/
+*.log
+state.json
+node_modules/

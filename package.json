@@ -1,0 +1,13 @@
+{
+  "name": "vespera-forecast-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bayesian probability calibration & impact-aware fractional Kelly prediction market bot",
+  "license": "MIT",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "start": "node src/bot.ts",
+    "test": "node --test tests/predictions.test.ts"
+  }
+}
